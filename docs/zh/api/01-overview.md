@@ -498,6 +498,7 @@ JSON 输出 - 错误：
 | POST | `/api/v1/pack/import` | 导入 `.ovpack` |
 | POST | `/api/v1/pack/backup` | 备份公开作用域 |
 | POST | `/api/v1/pack/restore` | 恢复备份包 |
+| GET | `/api/v1/pack/download/{task_id}` | 下载异步导出或备份生成的 `.ovpack` |
 
 ### [后台任务](17-tasks.md)、[运行观测](18-observer.md)与 [Metrics](09-metrics.md)
 
@@ -552,7 +553,7 @@ JSON 输出 - 错误：
 | PATCH | `/api/v1/user-settings/add-locations` | 更新当前用户的添加位置（deprecated） |
 | DELETE | `/api/v1/user-settings/add-locations` | 清除当前用户的添加位置设置（deprecated） |
 | DELETE | `/api/v1/admin/accounts/{account_id}/users/{user_id}` | 移除用户 |
-| GET | `/api/v1/admin/accounts/{account_id}/users/{user_id}/frozen-file` | 查询路径是否在账号内冻结列表中；必填 query `path` |
+| GET | `/api/v1/admin/accounts/{account_id}/users/{user_id}/frozen-file` | 查询路径是否在目标 user 的冻结列表中；必填 query `path` |
 | PUT | `/api/v1/admin/accounts/{account_id}/users/{user_id}/frozen-file` | 冻结或解冻 USER 文件 |
 | PUT | `/api/v1/admin/accounts/{account_id}/users/{user_id}/role` | 在 USER 与 ADMIN 之间变更用户角色 |
 | POST | `/api/v1/admin/accounts/{account_id}/users/{user_id}/key` | 重新生成用户 Key |
